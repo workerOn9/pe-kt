@@ -348,6 +348,13 @@ val solvers: Map<Int, () -> Long> = mapOf(
     327 to ::solve327,
     328 to ::solve328,
     330 to ::solve330,
+    331 to ::solve331,
+    333 to ::solve333,
+    334 to ::solve334,
+    335 to ::solve335,
+    337 to ::solve337,
+    338 to ::solve338,
+    340 to ::solve340,
 )
 
 /**
@@ -364,6 +371,9 @@ val stringSolvers: Map<Int, () -> String> = mapOf(
     317 to ::solve317,
     323 to ::solve323,
     329 to ::solve329,
+    332 to ::solve332,
+    336 to ::solve336,
+    339 to ::solve339,
 )
 
 /** PE 251 — 卡尔达诺三元组 ∛(a+b√c)+∛(a−b√c)=1：化为 27b²c=(a+1)²(8a−1) 后按 (q,r) 枚举计数，答案 = 18946051。 */
@@ -599,6 +609,36 @@ private fun solve328(): Long = solve0328Impl()
 
 /** PE 330 — 欧拉常数递推：a(n) 的 e 系数 A(n) 的 EGF = 1/((1−x)(2−eˣ))，A(10⁹)+B(10⁹) mod 77777777 = 15955822。 */
 private fun solve330(): Long = solve0330Impl()
+
+/** PE 331 — 十字翻转：GF(2) 线性化；偶数 N 唯一解 x=B⊕r_i⊕r_j，奇数 N 仅 N=5 可解，Σ = 467178235146843549。 */
+private fun solve331(): Long = solve0331Impl()
+
+/** PE 333 — 特殊拆分：3-smooth 数按 (i,j) 偏序，合法拆分为反链，列方向 DP + 计数饱和到 2，答案 = 3053105。 */
+private fun solve333(): Long = solve0333Impl()
+
+/** PE 334 — 倾倒豆子：一维 abelian sandpile，二阶矩增量恒为 2；终局为长度 T+1 的区间去一个洞，答案 150320021261690835。 */
+private fun solve334(): Long = solve0334Impl()
+
+/** PE 335 — 收集豆子：M(2^k+1)=4^k−3^k+2^{k+1}（模拟验证），三个等比数列 mod 7⁹ = 5032316。 */
+private fun solve335(): Long = solve0335Impl()
+
+/** PE 337 — 欧拉函数阶梯数列：f(y)=A(φ(y))−prefixF(φ(y))，Fenwick 维护 A，O(N log N)，N=2e7 → 85068035。 */
+private fun solve337(): Long = solve0337Impl()
+
+/** PE 338 — 剪裁方格纸：G=P−T+D，T={(a,b,c): abc≤N} 以最小元 ≤N^(1/3) 枚举，O(N^(2/3)) → 15614292。 */
+private fun solve338(): Long = solve0338Impl()
+
+/** PE 340 — 疯狂函数：a>c 时按 b−ka 分块得 F 为线性，闭式求和 mod 10⁹ = 291504964。 */
+private fun solve340(): Long = solve0340Impl()
+
+/** PE 332 — 球面三角形：Z(r) 格点 + 球面剩余公式，八面体群 48 对称精确剪枝，Σ A(r) = 2717.751525。 */
+private fun solve332(): String = solve0332Impl()
+
+/** PE 336 — 最费转盘：Simon 后缀反转，maximix 当且仅当每步选内点，选择序列双射生成 9! 个排列，第 2011 个 = CAGBIHEFJDK。 */
+private fun solve336(): String = solve0336Impl()
+
+/** PE 339 — 佩雷杜尔之子：Bellman 最优停止 + 调和递推，A[b] 的 O(n) 闭式，E(10000)=19823.542204。 */
+private fun solve339(): String = solve0339Impl()
 
 /** PE 323 — 随机整数的按位或：E[N] = Σ(1 − (1−2^{−k})³²)，答案字符串 = 6.3551758451。 */
 private fun solve323(): String = solve0323Impl()

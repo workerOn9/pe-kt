@@ -4,10 +4,19 @@
   "titleZh": "欧拉函数阶梯数列",
   "difficulty": 56,
   "difficultyLevel": "Level 22",
-  "tags": [],
+  "tags": [
+    "number-theory",
+    "dynamic-programming",
+    "euler-totient",
+    "sieve",
+    "fenwick-tree",
+    "prefix-sums"
+  ],
   "solvedBy": 831,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=337",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "85068035",
+  "bruteForceBaselineMs": 16.3,
+  "optimizedBaselineMs": 1485.2
 }

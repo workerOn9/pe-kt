@@ -4,10 +4,18 @@
   "titleZh": "最费转盘",
   "difficulty": 15,
   "difficultyLevel": "Level 5",
-  "tags": [],
+  "tags": [
+    "combinatorics",
+    "permutations",
+    "bijection",
+    "lexicographic-order",
+    "simulation"
+  ],
   "solvedBy": 2710,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=336",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "CAGBIHEFJDK",
+  "bruteForceBaselineMs": 5363.5,
+  "optimizedBaselineMs": 89.7
 }

@@ -4,10 +4,17 @@
   "titleZh": "疯狂函数",
   "difficulty": 22,
   "difficultyLevel": "Level 8",
-  "tags": [],
+  "tags": [
+    "recursion",
+    "piecewise-linear",
+    "modular-arithmetic",
+    "closed-form"
+  ],
   "solvedBy": 1588,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=340",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "291504964",
+  "bruteForceBaselineMs": 0.387,
+  "optimizedBaselineMs": 0.001
 }

@@ -4,10 +4,19 @@
   "titleZh": "佩雷杜尔之子",
   "difficulty": 76,
   "difficultyLevel": "Level 30",
-  "tags": [],
+  "tags": [
+    "probability",
+    "markov-decision-process",
+    "optimal-stopping",
+    "dynamic-programming",
+    "bellman-equation",
+    "closed-form"
+  ],
   "solvedBy": 837,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=339",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "19823.542204",
+  "bruteForceBaselineMs": 203.959,
+  "optimizedBaselineMs": 14.946
 }

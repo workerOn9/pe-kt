@@ -4,10 +4,19 @@
   "titleZh": "收集豆子",
   "difficulty": 36,
   "difficultyLevel": "Level 14",
-  "tags": [],
+  "tags": [
+    "simulation",
+    "pattern-discovery",
+    "closed-form",
+    "geometric-series",
+    "modular-arithmetic",
+    "modular-exponentiation"
+  ],
   "solvedBy": 810,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=335",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "5032316",
+  "bruteForceBaselineMs": 527.14,
+  "optimizedBaselineMs": 0.00075
 }
