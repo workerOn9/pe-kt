@@ -4,10 +4,19 @@
   "titleZh": "十字翻转",
   "difficulty": 91,
   "difficultyLevel": "Level 36",
-  "tags": [],
+  "tags": [
+    "gf2-linear-algebra",
+    "lights-out",
+    "lattice-counting",
+    "bitset",
+    "row-interval",
+    "parallel-scan"
+  ],
   "solvedBy": 751,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=331",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "467178235146843549",
+  "bruteForceBaselineMs": 264.0,
+  "optimizedBaselineMs": 2706.1
 }

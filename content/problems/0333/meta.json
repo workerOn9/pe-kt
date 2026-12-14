@@ -4,10 +4,19 @@
   "titleZh": "特殊拆分",
   "difficulty": 21,
   "difficultyLevel": "Level 8",
-  "tags": [],
+  "tags": [
+    "number-theory",
+    "combinatorics",
+    "dynamic-programming",
+    "smooth-numbers",
+    "partial-order",
+    "sieve"
+  ],
   "solvedBy": 1713,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=333",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "3053105",
+  "bruteForceBaselineMs": 116.134,
+  "optimizedBaselineMs": 228.653
 }

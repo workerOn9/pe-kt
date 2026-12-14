@@ -4,10 +4,19 @@
   "titleZh": "剪裁方格纸",
   "difficulty": 95,
   "difficultyLevel": "Level 37",
-  "tags": [],
+  "tags": [
+    "staircase-cut",
+    "divisor-summatory",
+    "hyperbola-method",
+    "harmonic-grouping",
+    "lattice-point-counting",
+    "modular-arithmetic"
+  ],
   "solvedBy": 613,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=338",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "15614292",
+  "bruteForceBaselineMs": 266.42,
+  "optimizedBaselineMs": 157.76
 }

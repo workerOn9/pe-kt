@@ -4,10 +4,17 @@
   "titleZh": "倾倒豆子",
   "difficulty": 57,
   "difficultyLevel": "Level 22",
-  "tags": [],
+  "tags": [
+    "chip-firing",
+    "abelian-sandpile",
+    "invariants",
+    "second-moment"
+  ],
   "solvedBy": 755,
   "hasVisualization": false,
   "sourceUrl": "https://projecteuler.net/problem=334",
   "fetchedAt": "2026-09-30",
-  "status": "draft"
+  "answer": "150320021261690835",
+  "bruteForceBaselineMs": 20.633,
+  "optimizedBaselineMs": 0.048
 }
